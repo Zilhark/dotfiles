@@ -1,0 +1,51 @@
+# Fonts (fallbacks included)
+font-family = FiraCode Nerd Font, JetBrainsMono Nerd Font, Iosevka Nerd Font, monospace
+font-size = 12
+font-feature = liga
+font-feature = calt
+font-feature = ss01
+
+# Window & visuals
+background-opacity = 0.95
+background-blur-radius = 20
+window-decoration = false
+window-padding-x = 10
+window-padding-y = 10
+window-save-state = always
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 3
+
+# Cursor
+cursor-style = block
+cursor-style-blink = true
+cursor-text = #2E3440
+cursor-color = #D8DEE9
+
+# Nord palette
+background = #2E3440
+foreground = #D8DEE9
+palette = 0=#3B4252
+palette = 8=#4C566A
+palette = 1=#BF616A
+palette = 9=#BF616A
+palette = 2=#A3BE8C
+palette = 10=#A3BE8C
+palette = 3=#EBCB8B
+palette = 11=#EBCB8B
+palette = 4=#81A1C1
+palette = 12=#81A1C1
+palette = 5=#B48EAD
+palette = 13=#B48EAD
+palette = 6=#88C0D0
+palette = 14=#8FBCBB
+palette = 7=#E5E9F0
+palette = 15=#ECEFF4
+
+# Shell integration
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+
+# Perf
+gtk-single-instance = true
+scrollback-limit = 15000
+
